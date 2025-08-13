@@ -54,6 +54,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
           backgroundImageUrl="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1887&auto=format&fit=crop"
           overlayClassName="bg-black/40"
           textAlignClassName="justify-start text-left"
+          navigate={navigate}
         />
         <HeroSection
           title="Fragrance & Beauty"
@@ -62,6 +63,7 @@ const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
           videoSrc="https://videos.pexels.com/video-files/4691225/4691225-hd_1920_1080_25fps.mp4"
           overlayClassName="bg-stone-300/20"
           textAlignClassName="justify-end text-right"
+          navigate={navigate}
         />
       </div>
     </main>

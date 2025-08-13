@@ -21,6 +21,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   videoSrc,
   overlayClassName,
   textAlignClassName,
+  navigate,
 }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(true);
@@ -41,9 +42,17 @@ const HeroSection: React.FC<HeroSectionProps> = ({
     }
   };
 
+  const handleClick = (e: MouseEvent<HTMLAnchorElement>) => {
+    if (navigate) {
+      e.preventDefault();
+      navigate(href);
+    }
+  };
+
   return (
     <a
       href={href}
+      onClick={handleClick}
       className="hero-section group relative flex flex-1 cursor-pointer items-end overflow-hidden p-10 text-white transition-all duration-500 ease-in-out md:p-16"
       style={{ backgroundImage: `url(${backgroundImageUrl})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
     >

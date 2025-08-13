@@ -6,4 +6,5 @@ export interface HeroSectionProps {
   videoSrc?: string;
   overlayClassName: string;
   textAlignClassName: string;
+  navigate?: (path: string) => void;
 }
